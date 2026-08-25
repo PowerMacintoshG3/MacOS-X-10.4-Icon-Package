@@ -14,4 +14,4 @@ All icons and brand assets are intellectual property of Apple Inc. This reposito
 
 # ⚠️ Compatibility Notice! ⚠️
 
-Note that most pictures here, will not work for Windows or any NT based operating system, or any Linux based operating system, due to the fact they cannot read the raw, uncompressed .icns files, they will exclusively work for macOS, but you can convert it to .png or .tiff 
+Note that most application icons here, will not work for Windows or any NT based operating system, or any Linux based operating system, due to the fact they cannot read the raw, uncompressed .icns files, they will exclusively work for macOS, but you can convert it to .png or .tiff 
